@@ -1,0 +1,6 @@
+# Article 57 l
+
+'Assemblée nationale se prononce sur les projets de lois déposés
+sur son bureau par le président de la République ou sur les
+propositions de lois déposées par les membres de l'Assemblée
+nationale .
