@@ -1,0 +1,15 @@
+# Visas
+
+'-....,
+PRE5IDENCE DE LA REPUBLIQUE REPUBLIQUE CENTRAFRICAINE
+Unit§ - Dignit§ - Trav~il
+L 0 I N' 91.012
+PORTANT REGLEiViENTATION DE ll\ CESSION
+DE LA PROPRIETE B,lTIE ET I~ON BATIE
+... _ ... __ ..... __ ...
+L'A55EMBLEE NATIONALE " DELIBERE ET ADOPTE,
+LE PRESIDENT DE L. REPUBLIQUE, CHEF DE L'ETAT
+PROMULGUE LH LDI DONT LA TENEUR SUIT :
+Art. 181' : Sent abroge8S les dispositions de la Loi nO 88.016 du
+29 AoQt 1986 et tDut~autr8s anterieures contrair~s a
+Art.. 2
