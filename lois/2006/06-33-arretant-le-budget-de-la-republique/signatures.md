@@ -1,0 +1,8 @@
+# Signatures
+
+Fait à BANGUI, le 28 décembre 2006
+
+LE PRESIDENT DE LA REPUBLIQUE,
+CHEF DE L’ETAT
+
+François BOZIZE YANGOUVONDA
