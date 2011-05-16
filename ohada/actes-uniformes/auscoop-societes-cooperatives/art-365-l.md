@@ -1,0 +1,6 @@
+# Article 365 l
+
+’assemblée générale ordinaire statue à la majorité des voix exprimées. Dans les cas
+où il est procédé à un scrutin, il n’est pas tenu compte des bulletins blancs.
+Section 3 : Assemblée générale extraordinaire
+Sous-section 1 : Attributions
