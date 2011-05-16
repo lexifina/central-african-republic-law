@@ -1,0 +1,5 @@
+# Article 83 a
+
+moins que les parties n'en conviennent autrement, la cession s'étend aux accessoires
+de la créance et entraîne de plein droit leur transfert et son opposabilité aux tiers sans
+autre formalité que celle énoncée à l'article précédent.
