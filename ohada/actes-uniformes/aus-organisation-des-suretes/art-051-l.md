@@ -1,0 +1,7 @@
+# Article 51 l
+
+'inscription des sûretés mobilières est faite à la requête du créancier, de l'agent des
+sûretés ou du constituant.
+L’inscription des privilèges généraux du Trésor, de l’Administration des douanes et des
+institutions de Sécurité Sociale est effectuée à la diligence du comptable public de l’ad-
+ministration créancière.
