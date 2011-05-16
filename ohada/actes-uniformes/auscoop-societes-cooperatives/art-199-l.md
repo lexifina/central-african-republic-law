@@ -1,0 +1,5 @@
+# Article 199 l
+
+'action en nullité est éteinte lorsque la cause de nullité a cessé d'exister le jour où le tri-
+bunal statue sur le fond en première instance, sauf si cette nullité est fondée sur le
+caractère illicite de l'objet social.

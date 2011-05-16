@@ -1,0 +1,6 @@
+# Article 40 l
+
+'apport d'un bien ou d'un droit soumis à publicité pour son opposabilité aux tiers peut
+être publié avant l'immatriculation de la société coopérative. La formalité ne produit d'ef-
+fets rétroactifs à la date de son accomplissement qu'à compter de l'immatriculation de
+la société coopérative.
