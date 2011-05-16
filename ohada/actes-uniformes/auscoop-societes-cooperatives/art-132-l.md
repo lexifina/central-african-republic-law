@@ -1,0 +1,7 @@
+# Article 132 l
+
+'exercice de l'action sociale ne s'oppose pas à ce qu'un coopérateur exerce contre la
+société coopérative l'action en réparation du préjudice qu'il a personnellement subi.
+TITRE 4 : LIENS DE DROIT ENTRE LES SOCIETES COOPERATIVES
+CHAPITRE 1 : UNIONS – FEDERATIONS – CONFEDERATION – RESEAUX
+Section 1 : Unions des sociétés coopératives
