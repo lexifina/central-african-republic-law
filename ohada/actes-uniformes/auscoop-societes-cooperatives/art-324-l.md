@@ -1,0 +1,5 @@
+# Article 324 l
+
+’assemblée générale élit parmi les membres du conseil d’administration un président
+et, le cas échéant, un vice-président qui, dans tous les cas, doivent être des personnes
+physiques.
