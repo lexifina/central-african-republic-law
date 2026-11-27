@@ -78,3 +78,10 @@ Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
+## Later additions (2026-11-27 onwards)
+
+The three codes were moved into `codes/` by a pure rename commit (0d656af, no text changed).
+
+Not used: these official hosts did not answer on 2026-11-27 (journal-officiel.cf, sgg.cf, assemblee-nationale.cf, cour-constitutionnelle.cf, presidence.cf: no connection). Scans without a text layer on the ministry sites (among them the Code de la famille on justice.gouv.cf) are left out. Appointment decrees are left out.
+
+Earlier constitutional texts (cf_extra.py) sit in their own folders under `constitution/anterieures/`, so the 2023 text in `constitution/` is untouched. CEMAC community law (cf_regional.py) is under `cemac/<type>/<year>/`, from the CEMAC Commission's media library, dated on the date of the text.
